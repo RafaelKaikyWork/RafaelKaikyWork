@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=B76E79&height=200&section=header&text=Oi,%20eu%20sou%20Rafael Kaiky&fontSize=42&fontColor=FFF5F5&fontAlignY=36" width="100%" alt="Oi, sou Rafael Kaiky" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=B76E79&height=200&section=header&text=Oi,%20eu%20sou%20Rafael Kaiky&fontSize=42&fontColor=FFF5F5&fontAlignY=36" width="100%" alt="" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&pause=1000&color=B76E79&center=true&vCenter=true&width=500&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%F0%9F%92%BB" alt="Bem-vindo cantinh">
 
